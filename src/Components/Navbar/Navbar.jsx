@@ -12,8 +12,10 @@ const Navbar = () => {
     const links = (
         <>
             <li><NavLink to='/'>Home</NavLink></li>
-            <li><NavLink to='/allFoods'>All Products</NavLink></li>
-            <li><NavLink to='/allReviews'>All Reviews</NavLink></li>
+            <li><NavLink to='/AllProducts'>All Products</NavLink></li>
+            <li><NavLink to='/Contact'>Contact</NavLink></li>
+            <li><NavLink to='/About'>About</NavLink></li>
+            <li><NavLink to='/UserCard'>My Card</NavLink></li>
         </>
     );
 
@@ -26,7 +28,7 @@ const Navbar = () => {
     }
 
     return (
-        <div className="navbar bg-base-100 shadow-sm w-[95%]  mx-auto">
+        <div className="navbar bg-base-100 shadow-sm w-[99%]  mx-auto">
             <div className="navbar-start">
                 <div className="dropdown">
                     <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -37,7 +39,7 @@ const Navbar = () => {
                     <ul
                         tabIndex={0}
                         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1000] mt-3 w-52 p-2 shadow">
-                        {/* {links} */}
+                        {links}
                     </ul>
                 </div>
                 <Logo></Logo>
@@ -45,7 +47,7 @@ const Navbar = () => {
 
             <div className="navbar-center hidden lg:flex">
                 <ul className="menu menu-horizontal px-1">
-                    {/* {links} */}
+                    {links}
                 </ul>
             </div>
 

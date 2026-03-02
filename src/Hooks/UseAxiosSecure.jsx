@@ -4,7 +4,7 @@ import React from 'react';
 
 
 const axiosSecure = axios.create({
-  baseURL: 'https://electro-hub-api-server.vercel.app'
+  baseURL: 'http://localhost:3000'
 });
 
 

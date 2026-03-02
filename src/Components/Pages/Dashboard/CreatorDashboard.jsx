@@ -208,7 +208,7 @@ const CreatorDashboard = () => {
                             <p className="text-gray-600 mb-6">
                                 Create engaging contests with custom tasks, prize money, and deadlines.
                             </p>
-                            <Link to="/dashboard/CreateContest">
+                            <Link to="/dashboard/AddProducts">
                                 <button className="w-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold py-3 rounded-lg hover:shadow-md transition-all hover:scale-[1.02]">
                                     Start Creating
                                 </button>
@@ -228,7 +228,7 @@ const CreatorDashboard = () => {
                             <p className="text-gray-600 mb-6">
                                 Edit, track, and analyze performance of your existing contests.
                             </p>
-                            <Link to="/dashboard/ShowContestTable">
+                            <Link to="/dashboard/ProductsTable">
                                 <button className="w-full bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-semibold py-3 rounded-lg hover:shadow-md transition-all hover:scale-[1.02]">
                                     View Dashboard
                                 </button>

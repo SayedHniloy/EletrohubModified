@@ -27,6 +27,12 @@ import PaymentSuccess from './Components/Pages/Products/PaymentSuccess.jsx';
 import PaidCard from './Components/Pages/Products/PaidCard.jsx';
 import AllProductsAdmin from './Components/Pages/Products/AllProductsAdmin.jsx';
 import AllProducts from './Components/Pages/Products/AllProducts.jsx';
+import Orders from './Components/Pages/Products/Orders.jsx';
+import AllOrders from './Components/Pages/Products/AllOrders.jsx';
+import OrderDetails from './Components/Pages/Products/OrderDetails.jsx';
+import About from './Components/Pages/Home.jsx/About.jsx';
+import Contact from './Components/Pages/Home.jsx/Contact.jsx';
+import UserCard from './Components/Pages/Products/UserCard.jsx';
 
 
 
@@ -68,6 +74,26 @@ const router = createBrowserRouter([
       {
         path:'/AllProducts',
         element:<AllProducts></AllProducts>
+      },
+      {
+        path:'/Orders',
+        element:<Orders></Orders>
+      },
+      {
+        path:'/OrderDetails/:id',
+        element:<OrderDetails></OrderDetails>
+      },
+      {
+        path:'/About',
+        element:<About></About>
+      },
+      {
+        path:'/Contact',
+        element:<Contact></Contact>
+      },
+      {
+        path:'/UserCard',
+        element:<UserCard></UserCard>
       }
     ]
   },
@@ -122,7 +148,11 @@ const router = createBrowserRouter([
       {
         path:'AllProductsAdmin',
         element:<AllProductsAdmin></AllProductsAdmin>
-      }
+      },
+      {
+        path:'AllOrders',
+        element:<AllOrders></AllOrders>
+      },
     ]
   }
 ]);

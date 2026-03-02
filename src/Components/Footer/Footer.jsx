@@ -4,7 +4,7 @@ import { Link } from "react-router";
 
 const Footer = () => {
     return (
-        <footer className="footer sm:footer-horizontal bg-base-300 text-base-content p-10 w-[95%] mx-auto">
+        <footer className="footer sm:footer-horizontal bg-base-300 text-base-content p-10 w-[99%] mx-auto">
             <nav>
                 <h6 className="footer-title">Services</h6>
                 <a className="link link-hover">Branding</a>
